@@ -1,0 +1,16 @@
+{
+    "name": "UartArcade",
+    "version": "0.0.1",
+    "description": "Nieoficjalne bloczki UART dla MakeCode Arcade",
+    "dependencies": {
+        "device": "*",
+        "serial": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
