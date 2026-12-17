@@ -2,9 +2,7 @@
     "name": "UartArcade",
     "version": "0.0.1",
     "description": "Nieoficjalne bloczki UART dla MakeCode Arcade",
-    "dependencies": {
-        "device": "*",
-        "serial": "*"
+    "UartArcade": "github:antektech/
     },
     "files": [
         "main.ts"
